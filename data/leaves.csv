@@ -1,0 +1,11 @@
+leave_id,emp_id,employee_name,leave_type,total_leaves,used_leaves,balance
+1,101,Arun,Casual,12,4,8
+2,102,Priya,Sick,12,3,9
+3,103,Karthik,Casual,12,5,7
+4,104,Divya,Earned,15,6,9
+5,105,Rahul,Casual,12,2,10
+6,106,Meena,Earned,15,5,10
+7,107,Vijay,Casual,12,3,9
+8,108,Anitha,Sick,12,4,8
+9,109,Suresh,Earned,15,7,8
+10,110,Kavya,Casual,12,1,11

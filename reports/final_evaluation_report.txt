@@ -1,0 +1,58 @@
+GOLDEN DATASET AND CUSTOM RAG EVALUATION REPORT
+=================================================================
+
+1. DATASET SUMMARY
+-----------------------------------------------------------------
+Total questions: 30
+Document retrieval questions: 20
+SQL questions: 5
+Unanswerable questions: 5
+
+2. DOCUMENT RETRIEVAL EVALUATION
+-----------------------------------------------------------------
+Precision@5: 0.2000
+Recall@5: 1.0000
+Mean Reciprocal Rank (MRR): 0.9500
+
+3. SQL EVALUATION
+-----------------------------------------------------------------
+Total tests: 5
+Passed: 5
+Failed: 0
+Accuracy: 100.00%
+
+SQL TEST DETAILS
+-----------------------------------------------------------------
+How many employees are in the IT department?
+Expected: 4 | Actual: 4 | PASS
+How many employees are in the HR department?
+Expected: 2 | Actual: 2 | PASS
+What is the total salary of all employees?
+Expected: 486000 | Actual: 486000.0 | PASS
+What is the average salary of employees?
+Expected: 48600 | Actual: 48600.0 | PASS
+What is Arun's January net salary?
+Expected: 42000 | Actual: 42000.0 | PASS
+
+4. OVERALL PROJECT STATUS
+-----------------------------------------------------------------
+Golden dataset validation: PASSED (verified separately)
+Document retrieval evaluation: COMPLETED
+SQL evaluation: PASSED
+
+5. TOOLS AND METHODS
+-----------------------------------------------------------------
+Python
+SQLite
+Scikit-learn TF-IDF
+Cosine similarity
+Custom Precision@K, Recall@K and MRR metrics
+
+6. PROJECT LIMITATIONS
+-----------------------------------------------------------------
+This project uses custom evaluation metrics.
+It is not a genuine RAGAS evaluation run.
+The RAGAS package and evaluator LLM were not available.
+Semantic answer quality and faithfulness were not measured.
+
+END OF REPORT
